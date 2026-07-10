@@ -1,0 +1,722 @@
+{
+ "version": 3,
+ "indexPages": [
+  "index.html"
+ ],
+ "redirects": [],
+ "files": [
+  {
+   "path": "index.json"
+  },
+  {
+   "path": "index.dat"
+  },
+  {
+   "path": "index.rdf"
+  },
+  {
+   "path": "history.rdf"
+  },
+  {
+   "path": "^metadata^"
+  },
+  {
+   "path": "index.html",
+   "url": "https://unifato.com/visafast/index9.html",
+   "role": "document",
+   "token": "1b1da592e9f5e303014063567d22b06e6bf04759"
+  },
+  {
+   "path": "index.xhtml",
+   "role": "document"
+  },
+  {
+   "path": "index.svg",
+   "role": "document"
+  },
+  {
+   "path": "jquery.waypoints.min.js",
+   "url": "https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js",
+   "role": "resource",
+   "token": "df4df00f2cdb8ec7a3185aa77fcdb1dcf7a3308a"
+  },
+  {
+   "path": "popper.min.js",
+   "url": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js",
+   "role": "resource",
+   "token": "5644db2ce2568ed5db271bc32854d7a27e4b7264"
+  },
+  {
+   "path": "tite9.svg",
+   "url": "https://unifato.com/visafast/assets/img/logo/tite9.svg",
+   "role": "resource",
+   "token": "4bda66d431cb7cf1ddc39872f1a008d7e1992d17"
+  },
+  {
+   "path": "js.js",
+   "url": "https://www.googletagmanager.com/gtag/js?id=G-6Q4WB74HM3",
+   "role": "resource",
+   "token": "215ae11592a4564f199afcf322e4812efe2e2284"
+  },
+  {
+   "path": "bootstrap.min.css",
+   "url": "https://unifato.com/visafast/assets/css/bootstrap.min.css",
+   "role": "css-utf-8",
+   "token": "2dff8d3910195d214e7da600a51443dd9a5e0f76"
+  },
+  {
+   "path": "magnific-popup.css",
+   "url": "https://unifato.com/visafast/assets/css/magnific-popup.css",
+   "role": "css-utf-8",
+   "token": "409369af17b5ec1c6dd94a0c134b013342b2c7e3"
+  },
+  {
+   "path": "owl.carousel.min.css",
+   "url": "https://unifato.com/visafast/assets/css/owl.carousel.min.css",
+   "role": "css-utf-8",
+   "token": "a3ccce61fb1f0c066861d711534c43cd0a5d7917"
+  },
+  {
+   "path": "slick-slider.css",
+   "url": "https://unifato.com/visafast/assets/css/slick-slider.css",
+   "role": "css-utf-8",
+   "token": "e159ebdf0e3cc695e35c5c06234c57e3a68246d2"
+  },
+  {
+   "path": "meanmenu.css",
+   "url": "https://unifato.com/visafast/assets/css/meanmenu.css",
+   "role": "css-utf-8",
+   "token": "208fa663666984a1f4f90c2f9cacf55460116302"
+  },
+  {
+   "path": "typography.css",
+   "url": "https://unifato.com/visafast/assets/css/typography.css",
+   "role": "css-utf-8",
+   "token": "650f5b0ddbc8b151663330357a9eb0a14b029eb0"
+  },
+  {
+   "path": "preloader.css",
+   "url": "https://unifato.com/visafast/assets/css/preloader.css",
+   "role": "css-utf-8",
+   "token": "5529e4a86f7005e77f455481511625c383816ad4"
+  },
+  {
+   "path": "mobile-menu.css",
+   "url": "https://unifato.com/visafast/assets/css/mobile-menu.css",
+   "role": "css-utf-8",
+   "token": "fa9f341a713509e040fd7082a72017e9de9274e2"
+  },
+  {
+   "path": "aos.css",
+   "url": "https://unifato.com/visafast/assets/css/aos.css",
+   "role": "css-utf-8",
+   "token": "79ea7b227b4a9dfa30d8176b8546010b7e14f2be"
+  },
+  {
+   "path": "header.css",
+   "url": "https://unifato.com/visafast/assets/css/header.css",
+   "role": "css-utf-8",
+   "token": "7b0645fb06f9ac619e732e131999806535e400db"
+  },
+  {
+   "path": "footer.css",
+   "url": "https://unifato.com/visafast/assets/css/footer.css",
+   "role": "css-utf-8",
+   "token": "aa40d368128cad1346fe17f00d3774090ff5aae1"
+  },
+  {
+   "path": "font-awesome-pro.css",
+   "url": "https://unifato.com/visafast/assets/css/font-awesome-pro.css",
+   "role": "css-utf-8",
+   "token": "abd381feebcf72c8676762477e5926929519097e"
+  },
+  {
+   "path": "fonts.css",
+   "url": "https://unifato.com/visafast/assets/css/fonts.css",
+   "role": "css-utf-8",
+   "token": "10b333b8582a991b5494f903697d607d627230d8"
+  },
+  {
+   "path": "blog-page.css",
+   "url": "https://unifato.com/visafast/assets/css/blog-page.css",
+   "role": "css-utf-8",
+   "token": "00d3dae7617337e32a89656482742ce188e90230"
+  },
+  {
+   "path": "modal-video.min.css",
+   "url": "https://unifato.com/visafast/assets/css/modal-video.min.css",
+   "role": "css-utf-8",
+   "token": "26e8249066222efa369c4c0de0d7bf4aff668503"
+  },
+  {
+   "path": "nice-select.css",
+   "url": "https://unifato.com/visafast/assets/css/nice-select.css",
+   "role": "css-utf-8",
+   "token": "fbdf99daa78ccdf9f4ce833f0b504270e82c9dca"
+  },
+  {
+   "path": "comon.css",
+   "url": "https://unifato.com/visafast/assets/css/comon.css",
+   "role": "css-utf-8",
+   "token": "ff2183b5cc2393613ac0b728193ddd58a1fc9780"
+  },
+  {
+   "path": "animation.css",
+   "url": "https://unifato.com/visafast/assets/css/animation.css",
+   "role": "css-utf-8",
+   "token": "c8e47715353406022fa3f413e3ea04e2620b354a"
+  },
+  {
+   "path": "visafast-unit.css",
+   "url": "https://unifato.com/visafast/assets/css/visafast-unit.css",
+   "role": "css-utf-8",
+   "token": "53f231e5bf3e13e89b0d59e3fd569d010a3d8532"
+  },
+  {
+   "path": "style.css",
+   "url": "https://unifato.com/visafast/style.css",
+   "role": "css-utf-8",
+   "token": "911b94f9a1a1c336fe104b2410050799e7f5e83c"
+  },
+  {
+   "path": "responsive.css",
+   "url": "https://unifato.com/visafast/assets/css/responsive.css",
+   "role": "css-utf-8",
+   "token": "fccc2d98f3446c5da4dbccb7607f3bfeada2190c"
+  },
+  {
+   "path": "header-logo9.svg",
+   "url": "https://unifato.com/visafast/assets/img/logo/header-logo9.svg",
+   "role": "resource",
+   "token": "6d1105874edc40de7ee902919caec8b75ee905ed"
+  },
+  {
+   "path": "visafast-core.css",
+   "url": "https://unifato.com/visafast/assets/css/visafast-core.css",
+   "role": "css-utf-8",
+   "token": "da9b3a5c03b5f2c50cdff8e13246eb536bb49d73"
+  },
+  {
+   "path": "jquery-3-6-0.min.js",
+   "url": "https://unifato.com/visafast/assets/js/jquery-3-6-0.min.js",
+   "role": "resource",
+   "token": "575b3ee4bf134f1179d1af526a57a8fae800c374"
+  },
+  {
+   "path": "demo5.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo5.png",
+   "role": "resource",
+   "token": "955322ec80c5a7ea0e6abacc1251229675838da8"
+  },
+  {
+   "path": "demo3.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo3.png",
+   "role": "resource",
+   "token": "006248510c7b01e5b1c348cba6e5908039444e78"
+  },
+  {
+   "path": "demo1.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo1.png",
+   "role": "resource",
+   "token": "574771bdd49176baa3b461cd5a001c972ff1ac6b"
+  },
+  {
+   "path": "demo6.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo6.png",
+   "role": "resource",
+   "token": "70ca5c1217702e47a0d687abb1e468d5bde020e4"
+  },
+  {
+   "path": "demo2.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo2.png",
+   "role": "resource",
+   "token": "d9bd8f47bb98ecfadbcebf961a333a246467c08b"
+  },
+  {
+   "path": "demo4.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo4.png",
+   "role": "resource",
+   "token": "a4d6f0b2b356269dad561997b869f696569abe5a"
+  },
+  {
+   "path": "demo7.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo7.png",
+   "role": "resource",
+   "token": "0fdf40e26affb82d0cec809499ae1b4b748ea399"
+  },
+  {
+   "path": "demo8.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo8.png",
+   "role": "resource",
+   "token": "d9af36dbb0bd50317d43147e2c1f870edf5a7c8c"
+  },
+  {
+   "path": "demo10.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo10.png",
+   "role": "resource",
+   "token": "b6269fc13fabb9aa5e880e67741f1538caef985c"
+  },
+  {
+   "path": "demo13.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo13.png",
+   "role": "resource",
+   "token": "fcaa976f8bd00c4b54e52e25ff5729d738aeec54"
+  },
+  {
+   "path": "demo14.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo14.png",
+   "role": "resource",
+   "token": "bf493e7043c2aa50975b344b8675237838cdc422"
+  },
+  {
+   "path": "demo9.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo9.png",
+   "role": "resource",
+   "token": "bbd5cd6b576e1b539e55f2fee59c21c908fe580b"
+  },
+  {
+   "path": "coming-soon.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/coming-soon.png",
+   "role": "resource",
+   "token": "81e846318e40388a3c5fc89ec7f3e9bcb5523207"
+  },
+  {
+   "path": "demo12.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo12.png",
+   "role": "resource",
+   "token": "c7beada96df9b89fdaf8e4faedba10c7759409da"
+  },
+  {
+   "path": "demo11.png",
+   "url": "https://unifato.com/visafast/assets/img/Demo/demo11.png",
+   "role": "resource",
+   "token": "2b45a1a58c5d482e05ff9596f9c664e26c7c4fd2"
+  },
+  {
+   "path": "footer-logo2.svg",
+   "url": "https://unifato.com/visafast/assets/img/logo/footer-logo2.svg",
+   "role": "resource",
+   "token": "73019a0dcb45beb5394a927b4c3e78892f87e936"
+  },
+  {
+   "path": "header-logo2.svg",
+   "url": "https://unifato.com/visafast/assets/img/logo/header-logo2.svg",
+   "role": "resource",
+   "token": "b0e6e11421ba8d97b6a78313fb816b742a749dc8"
+  },
+  {
+   "path": "mobile-menu-icon1.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/mobile-menu-icon1.svg",
+   "role": "resource",
+   "token": "9a2c7b277ff72493b15132b14799fc797919b352"
+  },
+  {
+   "path": "mobile-menu-icon2.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/mobile-menu-icon2.svg",
+   "role": "resource",
+   "token": "70d7deebcc5610c1dca8a854109ecf9eb4a7cf37"
+  },
+  {
+   "path": "mobile-menu-icon3.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/mobile-menu-icon3.svg",
+   "role": "resource",
+   "token": "4760658d34c2f2fe75bb57d496615ec92ed2b6cb"
+  },
+  {
+   "path": "hero9-main-img-shape.png",
+   "url": "https://unifato.com/visafast/assets/img/bg/hero9-main-img-shape.png",
+   "role": "resource",
+   "token": "a33cc2037dcbc774d4b3ba21275487c26034e90b"
+  },
+  {
+   "path": "hero9-main-img.png",
+   "url": "https://unifato.com/visafast/assets/img/image/hero9-main-img.png",
+   "role": "resource",
+   "token": "902d2db3438d3c7b73012f828ae6a867e97003ab"
+  },
+  {
+   "path": "hero9-shape1.svg",
+   "url": "https://unifato.com/visafast/assets/img/shapes/hero9-shape1.svg",
+   "role": "resource",
+   "token": "89be7b604b5c723fcade63d8a576d61c214ce268"
+  },
+  {
+   "path": "hero9-shape3.svg",
+   "url": "https://unifato.com/visafast/assets/img/shapes/hero9-shape3.svg",
+   "role": "resource",
+   "token": "66021e3a42eac49a45ae15ebfe1e944575050db3"
+  },
+  {
+   "path": "hero9-shape2.svg",
+   "url": "https://unifato.com/visafast/assets/img/shapes/hero9-shape2.svg",
+   "role": "resource",
+   "token": "813ddd2c966233a7aaf886f11400e3043c8f4a12"
+  },
+  {
+   "path": "hero9-shape4.svg",
+   "url": "https://unifato.com/visafast/assets/img/shapes/hero9-shape4.svg",
+   "role": "resource",
+   "token": "6caaaf798759825f69230bf8e70018b0b43d20f6"
+  },
+  {
+   "path": "hero9-shape5.svg",
+   "url": "https://unifato.com/visafast/assets/img/shapes/hero9-shape5.svg",
+   "role": "resource",
+   "token": "6b8ab59e1827170285017a5e4411d1061a2bfc90"
+  },
+  {
+   "path": "about9-img1.png",
+   "url": "https://unifato.com/visafast/assets/img/image/about9-img1.png",
+   "role": "resource",
+   "token": "1b2130fc435ce0d7099e444b139eff5e729afb02"
+  },
+  {
+   "path": "about9-img2.png",
+   "url": "https://unifato.com/visafast/assets/img/image/about9-img2.png",
+   "role": "resource",
+   "token": "290a365c8d6408fd69a8b60f7cb4e50139708548"
+  },
+  {
+   "path": "about9-icon1.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/about9-icon1.svg",
+   "role": "resource",
+   "token": "23d29323cbfad9dadfd579a24c7d00656679648c"
+  },
+  {
+   "path": "about9-icon2.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/about9-icon2.svg",
+   "role": "resource",
+   "token": "5635c18853ffa1ee3be9730fe7a51489eb6137e5"
+  },
+  {
+   "path": "about9-icon3.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/about9-icon3.svg",
+   "role": "resource",
+   "token": "0877c22d385510c8cb2c0368c98afbfa20c16045"
+  },
+  {
+   "path": "about9-icon4.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/about9-icon4.svg",
+   "role": "resource",
+   "token": "aaafbc318141071a61c13c776be82965e3cc7524"
+  },
+  {
+   "path": "service9-img1.png",
+   "url": "https://unifato.com/visafast/assets/img/image/service9-img1.png",
+   "role": "resource",
+   "token": "43f67a3e72f804f37749b4cc7b91a23378f28ff0"
+  },
+  {
+   "path": "service9-icon1.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/service9-icon1.svg",
+   "role": "resource",
+   "token": "676e1718d2a827ce08b61e3c26722fcbc242e12d"
+  },
+  {
+   "path": "service9-img2.png",
+   "url": "https://unifato.com/visafast/assets/img/image/service9-img2.png",
+   "role": "resource",
+   "token": "9cd89cc22d006f6cf7616d1bf541df6122337d1d"
+  },
+  {
+   "path": "service9-img3.png",
+   "url": "https://unifato.com/visafast/assets/img/image/service9-img3.png",
+   "role": "resource",
+   "token": "5b517aecaf24c86e5ca2ada524e104da68f29f11"
+  },
+  {
+   "path": "service9-icon3.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/service9-icon3.svg",
+   "role": "resource",
+   "token": "83c8a85280ad8599c9311f1dccfc7c798b7ced91"
+  },
+  {
+   "path": "service9-icon2.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/service9-icon2.svg",
+   "role": "resource",
+   "token": "0d44aceaccd572b25cb61e9c4b41c8cc8c9a52a4"
+  },
+  {
+   "path": "service9-img4.png",
+   "url": "https://unifato.com/visafast/assets/img/image/service9-img4.png",
+   "role": "resource",
+   "token": "d1fce414697263527b522cfaece65161691248a1"
+  },
+  {
+   "path": "service9-icon4.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/service9-icon4.svg",
+   "role": "resource",
+   "token": "0d871eee728b8cee8319edd539b1bb1f9a48a33d"
+  },
+  {
+   "path": "service9-img5.png",
+   "url": "https://unifato.com/visafast/assets/img/image/service9-img5.png",
+   "role": "resource",
+   "token": "c70e5b85d3205645ac52fe6affe7448a6a5cd3dc"
+  },
+  {
+   "path": "service9-icon5.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/service9-icon5.svg",
+   "role": "resource",
+   "token": "0360a835d1d945f366ce5150618775842de416c8"
+  },
+  {
+   "path": "service9-img6.png",
+   "url": "https://unifato.com/visafast/assets/img/image/service9-img6.png",
+   "role": "resource",
+   "token": "477a6f4434068ff6dc9c72dab05fe5deac67b12c"
+  },
+  {
+   "path": "service9-icon6.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/service9-icon6.svg",
+   "role": "resource",
+   "token": "66ad356905546ed836d827dde5ef072df10e9ce2"
+  },
+  {
+   "path": "choose9-icon1.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/choose9-icon1.svg",
+   "role": "resource",
+   "token": "2717ab542138003f3c2150ce65c530ee527d51cb"
+  },
+  {
+   "path": "choose9-icon2.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/choose9-icon2.svg",
+   "role": "resource",
+   "token": "ffc49d989c83b870d353920ed115c8695027bb6a"
+  },
+  {
+   "path": "choose9-icon3.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/choose9-icon3.svg",
+   "role": "resource",
+   "token": "f3722ebcb0130ca183dae809166795a3d0054ca7"
+  },
+  {
+   "path": "choose2-main-image.png",
+   "url": "https://unifato.com/visafast/assets/img/image/choose2-main-image.png",
+   "role": "resource",
+   "token": "6805b35ad458df60479bcf50f82d5adb584f005a"
+  },
+  {
+   "path": "choose9-icon4.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/choose9-icon4.svg",
+   "role": "resource",
+   "token": "62bee52ba7f313de736a2c77e01b15260c73e256"
+  },
+  {
+   "path": "choose9-shape2.svg",
+   "url": "https://unifato.com/visafast/assets/img/shapes/choose9-shape2.svg",
+   "role": "resource",
+   "token": "7930c1b963eee23b28278ed158bc63e092db9ce3"
+  },
+  {
+   "path": "choose9-icon5.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/choose9-icon5.svg",
+   "role": "resource",
+   "token": "70f9ed91a2ca994442fb19f74f7cd235e9f9f8de"
+  },
+  {
+   "path": "choose9-icon6.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/choose9-icon6.svg",
+   "role": "resource",
+   "token": "afd38b6b4fade67b4dbec91a9544509fccbf5b92"
+  },
+  {
+   "path": "choose9-shape1.svg",
+   "url": "https://unifato.com/visafast/assets/img/shapes/choose9-shape1.svg",
+   "role": "resource",
+   "token": "bc32fe3c961ab3cd9f84e6fc6e2db1fc7a90530e"
+  },
+  {
+   "path": "countries8-img1.png",
+   "url": "https://unifato.com/visafast/assets/img/image/countries8-img1.png",
+   "role": "resource",
+   "token": "a4ce0da2f79068af728aea4c693f0c7ef32fe8a6"
+  },
+  {
+   "path": "countries8-img2.png",
+   "url": "https://unifato.com/visafast/assets/img/image/countries8-img2.png",
+   "role": "resource",
+   "token": "2e78e2351b42236f45486ec1317ff8047bbd4852"
+  },
+  {
+   "path": "countries8-img3.png",
+   "url": "https://unifato.com/visafast/assets/img/image/countries8-img3.png",
+   "role": "resource",
+   "token": "95c6955b0f2c23e8765ef97ed614e506fdda151c"
+  },
+  {
+   "path": "countries8-img5.png",
+   "url": "https://unifato.com/visafast/assets/img/image/countries8-img5.png",
+   "role": "resource",
+   "token": "125377288423ef361da7ca896cfed2971a3d05ef"
+  },
+  {
+   "path": "countries8-img4.png",
+   "url": "https://unifato.com/visafast/assets/img/image/countries8-img4.png",
+   "role": "resource",
+   "token": "bcebdf9c0fd3246ce75edab4526a5e53d1668572"
+  },
+  {
+   "path": "countries8-img6.png",
+   "url": "https://unifato.com/visafast/assets/img/image/countries8-img6.png",
+   "role": "resource",
+   "token": "3b435e200f39360c7474e54e73e7799a57aa5165"
+  },
+  {
+   "path": "team4-img1.png",
+   "url": "https://unifato.com/visafast/assets/img/image/team4-img1.png",
+   "role": "resource",
+   "token": "ae8e3bd48a78cac9c01a327a20d8cb0c1bb2601e"
+  },
+  {
+   "path": "team4-img2.png",
+   "url": "https://unifato.com/visafast/assets/img/image/team4-img2.png",
+   "role": "resource",
+   "token": "bcc23e6fcb2c1a1ef2f7cefb1e4b48d91fa3e0bd"
+  },
+  {
+   "path": "team4-img3.png",
+   "url": "https://unifato.com/visafast/assets/img/image/team4-img3.png",
+   "role": "resource",
+   "token": "31d24f57605b0a99846a1b033eac1e05496085b3"
+  },
+  {
+   "path": "team4-img4.png",
+   "url": "https://unifato.com/visafast/assets/img/image/team4-img4.png",
+   "role": "resource",
+   "token": "7f2531e357a2fcb0adf4d19c8c3b7ae4a6051e30"
+  },
+  {
+   "path": "google.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/google.svg",
+   "role": "resource",
+   "token": "ba902469ce17233adda902a788cb47f31cf412f1"
+  },
+  {
+   "path": "testimonial1-img1.png",
+   "url": "https://unifato.com/visafast/assets/img/image/testimonial1-img1.png",
+   "role": "resource",
+   "token": "8d8fdbb2da838377ba2f46e8dd110bbe6cb043a5"
+  },
+  {
+   "path": "testimonial1-img2.png",
+   "url": "https://unifato.com/visafast/assets/img/image/testimonial1-img2.png",
+   "role": "resource",
+   "token": "c231bf2db42261300a015ead15e74141f3f470db"
+  },
+  {
+   "path": "contact9-icon1.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/contact9-icon1.svg",
+   "role": "resource",
+   "token": "40a2eb1224c4866d2c961553a70f4dd2fb40e07c"
+  },
+  {
+   "path": "contact9-icon2.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/contact9-icon2.svg",
+   "role": "resource",
+   "token": "22a52352620ad1f5e8fd95694165c1a7b190f069"
+  },
+  {
+   "path": "contact9-icon3.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/contact9-icon3.svg",
+   "role": "resource",
+   "token": "726cd765433097cfa0a0bd00324cebd881d0a100"
+  },
+  {
+   "path": "cta-shape1.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/cta-shape1.svg",
+   "role": "resource",
+   "token": "6865bdc6a087594d96ddf712b2ca2dd3087d6971"
+  },
+  {
+   "path": "cta-shape2.svg",
+   "url": "https://unifato.com/visafast/assets/img/icons/cta-shape2.svg",
+   "role": "resource",
+   "token": "6f56e234fa21931712f9feb4d66025d3dd0c3374"
+  },
+  {
+   "path": "owl.carousel.min.js",
+   "url": "https://unifato.com/visafast/assets/js/owl.carousel.min.js",
+   "role": "resource",
+   "token": "c6620c7ac88a8712943dbae82713f39d38d59749"
+  },
+  {
+   "path": "fontawesome.js",
+   "url": "https://unifato.com/visafast/assets/js/fontawesome.js",
+   "role": "resource",
+   "token": "7707ea9e9e9d7ab96c2e68e110e60f288191b0e5"
+  },
+  {
+   "path": "bootstrap.min.js",
+   "url": "https://unifato.com/visafast/assets/js/bootstrap.min.js",
+   "role": "resource",
+   "token": "9c442b653161b15cc6157d5c0aa8dd04e8a180f2"
+  },
+  {
+   "path": "aos.js",
+   "url": "https://unifato.com/visafast/assets/js/aos.js",
+   "role": "resource",
+   "token": "c97d8d1e22284caeb3c5dfcefcbc1b203de5aaf7"
+  },
+  {
+   "path": "jquery.magnific-popup.min.js",
+   "url": "https://unifato.com/visafast/assets/js/jquery.magnific-popup.min.js",
+   "role": "resource",
+   "token": "9413d19ad2043ce317da4baebd95352af2a9c2d8"
+  },
+  {
+   "path": "slick-slider.js",
+   "url": "https://unifato.com/visafast/assets/js/slick-slider.js",
+   "role": "resource",
+   "token": "9e22290b9e90da801d615aded69fcd458893be93"
+  },
+  {
+   "path": "mobile-menu.js",
+   "url": "https://unifato.com/visafast/assets/js/mobile-menu.js",
+   "role": "resource",
+   "token": "178fdfbe1caae4231ef43b3e933ddd6c334d690a"
+  },
+  {
+   "path": "tilt.jquery.js",
+   "url": "https://unifato.com/visafast/assets/js/tilt.jquery.js",
+   "role": "resource",
+   "token": "cc26258de387fc44ad78a92ce0aa5b05acf84bef"
+  },
+  {
+   "path": "jquery.countup.js",
+   "url": "https://unifato.com/visafast/assets/js/jquery.countup.js",
+   "role": "resource",
+   "token": "831f50dc9388b3089331578738f3c31cdf22e437"
+  },
+  {
+   "path": "jquery.nice-select.js",
+   "url": "https://unifato.com/visafast/assets/js/jquery.nice-select.js",
+   "role": "resource",
+   "token": "5b8acbe07b3c1d58ee25774347101ffb61178b01"
+  },
+  {
+   "path": "jquery.lineProgressbar.js",
+   "url": "https://unifato.com/visafast/assets/js/jquery.lineProgressbar.js",
+   "role": "resource",
+   "token": "4067e2acaed406a9420737986b664f7e10365b6b"
+  },
+  {
+   "path": "mobile-meanmenu.js",
+   "url": "https://unifato.com/visafast/assets/js/mobile-meanmenu.js",
+   "role": "resource",
+   "token": "40bb138cbee9fafe45dcdc5e7c2659d265e5e8c2"
+  },
+  {
+   "path": "main.js",
+   "url": "https://unifato.com/visafast/assets/js/main.js",
+   "role": "resource",
+   "token": "bacd7c23638a4f8e384df823cc6dbced387c12eb"
+  },
+  {
+   "path": "web.js",
+   "url": "https://unifato.com/web.js",
+   "role": "resource",
+   "token": "58ecf1672b72e273d83233810a313c4d91ebb79b"
+  }
+ ]
+}
